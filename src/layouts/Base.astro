@@ -6,7 +6,7 @@ const { d, locale } = Astro.props;
 const paths = { vi: '/', en: '/en/' };
 const url = new URL(paths[locale], Astro.site);
 // ?v= đổi mỗi khi vẽ lại og.jpg để Facebook/Zalo lấy ảnh mới thay vì ảnh cũ trong cache.
-const og = new URL('/og.jpg?v=2', Astro.site);
+const og = new URL('/og.jpg?v=3', Astro.site);
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
